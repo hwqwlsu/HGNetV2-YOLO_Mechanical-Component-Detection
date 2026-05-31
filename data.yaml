@@ -1,0 +1,6 @@
+train: /root/ultralytics-main-mps/datasets/train/images
+val: /root/ultralytics-main-mps/datasets/val/images
+test: /root/ultralytics-main-mps/datasets/test/images
+
+nc: 4
+names: ['Bearing', 'Bolt', 'Gear', 'Nut']
